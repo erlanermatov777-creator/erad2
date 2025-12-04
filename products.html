@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="title_products">Продукция — Компания</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/logo.svg" alt="logo" /></a>
+      <nav class="nav">
+        <a href="index.html" data-i18n="nav_home">Главная</a>
+        <a href="about.html" data-i18n="nav_about">О нас</a>
+        <a href="products.html" data-i18n="nav_products">Продукция</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+      <div class="controls">
+        <select id="langSwitcher" aria-label="language switcher"></select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 data-i18n="products_title">Наши продукты</h1>
+    <section class="products-grid" id="productsGrid">
+      <!-- карточки генерируются через JS -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> <span data-i18n="company_name">Компания</span></p>
+    </div>
+  </footer>
+
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
